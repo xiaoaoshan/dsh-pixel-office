@@ -1,0 +1,3 @@
+- insert:
+    - id: pixel-office
+      name: '@local/dsh-pixel-office'
