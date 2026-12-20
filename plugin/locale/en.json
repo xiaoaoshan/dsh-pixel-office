@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Whale Studio",
-    "description": "Animated animal workspace for live DSH agents and team tasks. Chinese interface."
+    "description": "Modern agents are getting better at working on their own, but I often feel left out of the loop. Who is doing the research? Who is writing code? When the screen says “Waiting for subagents”, who am I waiting for? I built Pixel Office for DeepSeek Harness so I could see at a glance what each agent is doing and click a desk to see its assignment and steps."
   }
 }

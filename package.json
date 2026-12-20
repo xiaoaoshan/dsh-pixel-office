@@ -1,6 +1,6 @@
 {
   "name": "pixel-office-dev",
-  "version": "4.12.12",
+  "version": "4.12.13",
   "private": true,
   "scripts": {
     "build": "python3 build.py",
@@ -10,5 +10,6 @@
     "playwright": "^1.50.0",
     "react": "18.3.1",
     "react-dom": "18.3.1"
-  }
+  },
+  "author": "枇杷叶子"
 }

@@ -1,9 +1,9 @@
 {
   "name": "@local/dsh-pixel-office",
-  "version": "4.12.12",
+  "version": "4.12.13",
   "private": true,
   "type": "module",
-  "description": "Animated animal workspace for live DSH agents and team tasks. Chinese interface.",
+  "description": "我觉得，现代智能体越来越擅长自己完成任务，却越来越忽视和人的交互。尤其是多个智能体一起工作的时候。任务派出去了，到底有几个智能体在干活？谁在查资料，谁在写代码？屏幕上写着「等待子智能体」，可到底在等谁？我想一眼就能看清这些，所以做了「鲸鱼事务所」。这是一个给 DeepSeek Harness 用的多智能体可视化插件。每个开工的智能体都会在像素办公室里入座，头顶的气泡显示它正在做什么。点一下工位，还能看到具体的分工和执行步骤。",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -36,5 +36,6 @@
         "@deepseek-ai/dsh-client-ui-session-status"
       ]
     }
-  }
+  },
+  "author": "枇杷叶子"
 }
